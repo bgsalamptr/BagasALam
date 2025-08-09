@@ -1,0 +1,6 @@
+cd path/ke/project
+git init
+git remote add origin https://github.com/username/matrix-calculator-jsf.git
+git add .
+git commit -m "First commit"
+git push -u origin master
